@@ -1,3 +1,14 @@
+## 🚀 Live Demo
+
+**Try the College FAQ RAG Chatbot here:**
+
+[Open Live Chatbot](https://college-faq-rag-chatbot-xawtp7hhwxfutp6aguirqb.streamlit.app/)
+
+Ask questions about college facilities, library timings, attendance, admissions, and more.
+
+## 💻 GitHub Repository
+
+[View Source Code](https://github.com/YasaswiU/college-faq-rag-chatbot)
 # 🎓 College FAQ – RAG-Based Dataset Chatbot
 
 A Retrieval-Augmented Generation (RAG) chatbot that answers questions **strictly from a supplied FAQ dataset**.
