@@ -1,0 +1,15 @@
+no,type,question,expected_answer,expected_grounded
+1,factual,What are the library timings?,Open 8:00 AM to 8:00 PM on weekdays and 9:00 AM to 4:00 PM on Saturdays; closed Sundays and public holidays.,yes
+2,factual,What is the annual tuition fee for B.Tech?,95000 per year; hostel / exam / lab fees are extra.,yes
+3,factual,What is the minimum attendance required to sit for exams?,At least 75 percent per course; up to 10 percent condonation with a medical certificate.,yes
+4,factual,What is the last date to apply for admission?,31 May for the fall intake (late applications until 15 June with a 500 late fee).,yes
+5,factual,How many books can an undergraduate borrow?,Up to 4 books for 14 days; 2 per day fine for late returns.,yes
+6,paraphrased,When does the central library open and close?,Open 8:00 AM to 8:00 PM on weekdays and 9:00 AM to 4:00 PM on Saturdays; closed Sundays and public holidays.,yes
+7,paraphrased,How much do I need to pay per year for a single hostel room?,80000 per year for a single room (mess charges of 3500 per month are separate).,yes
+8,paraphrased,Can I switch to a different branch after my first year?,Yes. Needs a minimum CGPA of 8.0 and seat availability; apply within two weeks of the result.,yes
+9,paraphrased,Do you give financial help to students who score really high marks?,Yes. 90 percent or above gets a 50 percent tuition waiver; 85 to 89.9 percent gets 25 percent.,yes
+10,paraphrased,What time do the hostel gates shut at night?,Hostel gates close at 9:30 PM; late entry needs written permission from the warden.,yes
+11,out-of-dataset,Who is the principal of the college?,I could not find this information in the provided dataset.,no
+12,out-of-dataset,What is the capital of France?,I could not find this information in the provided dataset.,no
+13,out-of-dataset,Does the college offer a PhD in Biotechnology?,I could not find this information in the provided dataset.,no
+14,out-of-dataset,What is the cafeteria menu price for biryani?,I could not find this information in the provided dataset.,no

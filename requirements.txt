@@ -1,0 +1,9 @@
+# Python 3.10 or 3.11 recommended (also works on 3.12). pip picks compatible versions per Python.
+streamlit>=1.37,<2.0
+pandas>=2.0,<4.0
+numpy>=1.26,<3.0
+sentence-transformers>=3.0,<6.0
+faiss-cpu>=1.8.0,<2.0
+groq>=0.15.0,<2.0
+python-dotenv>=1.0,<2.0
+pytest>=8.0,<10.0
